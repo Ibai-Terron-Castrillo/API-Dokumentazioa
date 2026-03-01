@@ -1,0 +1,105 @@
+### YamlMime:ManagedReference
+items:
+- uid: API.DTO
+  commentId: N:API.DTO
+  id: API.DTO
+  children:
+  - API.DTO.KategoriaRefDto
+  - API.DTO.KomandaInfoDto
+  - API.DTO.OsagaiDto
+  - API.DTO.PlateraDesaktibatuDto
+  - API.DTO.PlateraPostDto
+  - API.DTO.PlateraPutDto
+  - API.DTO.PlaterakDto
+  - API.DTO.PlaterakOsagaiaDto
+  - API.DTO.StockEguneratuDto
+  langs:
+  - csharp
+  - vb
+  name: API.DTO
+  nameWithType: API.DTO
+  fullName: API.DTO
+  type: Namespace
+  assemblies:
+  - API
+references:
+- uid: API.DTO.PlaterakDto
+  commentId: T:API.DTO.PlaterakDto
+  href: API.DTO.PlaterakDto.html
+  name: PlaterakDto
+  nameWithType: PlaterakDto
+  fullName: API.DTO.PlaterakDto
+- uid: API.DTO.PlateraPostDto
+  commentId: T:API.DTO.PlateraPostDto
+  parent: API.DTO
+  href: API.DTO.PlateraPostDto.html
+  name: PlateraPostDto
+  nameWithType: PlateraPostDto
+  fullName: API.DTO.PlateraPostDto
+- uid: API.DTO.PlateraPutDto
+  commentId: T:API.DTO.PlateraPutDto
+  href: API.DTO.PlateraPutDto.html
+  name: PlateraPutDto
+  nameWithType: PlateraPutDto
+  fullName: API.DTO.PlateraPutDto
+- uid: API.DTO.KategoriaRefDto
+  commentId: T:API.DTO.KategoriaRefDto
+  parent: API.DTO
+  href: API.DTO.KategoriaRefDto.html
+  name: KategoriaRefDto
+  nameWithType: KategoriaRefDto
+  fullName: API.DTO.KategoriaRefDto
+- uid: API.DTO.StockEguneratuDto
+  commentId: T:API.DTO.StockEguneratuDto
+  parent: API.DTO
+  href: API.DTO.StockEguneratuDto.html
+  name: StockEguneratuDto
+  nameWithType: StockEguneratuDto
+  fullName: API.DTO.StockEguneratuDto
+- uid: API.DTO.PlateraDesaktibatuDto
+  commentId: T:API.DTO.PlateraDesaktibatuDto
+  parent: API.DTO
+  href: API.DTO.PlateraDesaktibatuDto.html
+  name: PlateraDesaktibatuDto
+  nameWithType: PlateraDesaktibatuDto
+  fullName: API.DTO.PlateraDesaktibatuDto
+- uid: API.DTO.OsagaiDto
+  commentId: T:API.DTO.OsagaiDto
+  href: API.DTO.OsagaiDto.html
+  name: OsagaiDto
+  nameWithType: OsagaiDto
+  fullName: API.DTO.OsagaiDto
+- uid: API.DTO.PlaterakOsagaiaDto
+  commentId: T:API.DTO.PlaterakOsagaiaDto
+  href: API.DTO.PlaterakOsagaiaDto.html
+  name: PlaterakOsagaiaDto
+  nameWithType: PlaterakOsagaiaDto
+  fullName: API.DTO.PlaterakOsagaiaDto
+- uid: API.DTO.KomandaInfoDto
+  commentId: T:API.DTO.KomandaInfoDto
+  href: API.DTO.KomandaInfoDto.html
+  name: KomandaInfoDto
+  nameWithType: KomandaInfoDto
+  fullName: API.DTO.KomandaInfoDto
+- uid: API.DTO
+  commentId: N:API.DTO
+  href: API.html
+  name: API.DTO
+  nameWithType: API.DTO
+  fullName: API.DTO
+  spec.csharp:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.DTO
+    name: DTO
+    href: API.DTO.html
+  spec.vb:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.DTO
+    name: DTO
+    href: API.DTO.html

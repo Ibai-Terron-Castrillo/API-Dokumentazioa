@@ -1,0 +1,179 @@
+### YamlMime:ManagedReference
+items:
+- uid: API.Controllers
+  commentId: N:API.Controllers
+  id: API.Controllers
+  children:
+  - API.Controllers.ErabiltzaileaController
+  - API.Controllers.ErreserbaMahaiakController
+  - API.Controllers.ErreserbakController
+  - API.Controllers.EskaeraCreateDto
+  - API.Controllers.EskaeraDetailDto
+  - API.Controllers.EskaeraDto
+  - API.Controllers.EskaeraOsagaiaCreateDto
+  - API.Controllers.EskaeraOsagaiaDto
+  - API.Controllers.EskaeraUpdateDto
+  - API.Controllers.EskaerakController
+  - API.Controllers.FakturakController
+  - API.Controllers.HornitzaileakController
+  - API.Controllers.HornitzaileakController.HornitzaileDto
+  - API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto
+  - API.Controllers.PlaterakController
+  langs:
+  - csharp
+  - vb
+  name: API.Controllers
+  nameWithType: API.Controllers
+  fullName: API.Controllers
+  type: Namespace
+  assemblies:
+  - API
+references:
+- uid: API.Controllers.ErabiltzaileaController
+  commentId: T:API.Controllers.ErabiltzaileaController
+  href: API.Controllers.ErabiltzaileaController.html
+  name: ErabiltzaileaController
+  nameWithType: ErabiltzaileaController
+  fullName: API.Controllers.ErabiltzaileaController
+- uid: API.Controllers.ErreserbakController
+  commentId: T:API.Controllers.ErreserbakController
+  href: API.Controllers.ErreserbakController.html
+  name: ErreserbakController
+  nameWithType: ErreserbakController
+  fullName: API.Controllers.ErreserbakController
+- uid: API.Controllers.ErreserbaMahaiakController
+  commentId: T:API.Controllers.ErreserbaMahaiakController
+  href: API.Controllers.ErreserbaMahaiakController.html
+  name: ErreserbaMahaiakController
+  nameWithType: ErreserbaMahaiakController
+  fullName: API.Controllers.ErreserbaMahaiakController
+- uid: API.Controllers.EskaerakController
+  commentId: T:API.Controllers.EskaerakController
+  href: API.Controllers.EskaerakController.html
+  name: EskaerakController
+  nameWithType: EskaerakController
+  fullName: API.Controllers.EskaerakController
+- uid: API.Controllers.EskaeraDto
+  commentId: T:API.Controllers.EskaeraDto
+  parent: API.Controllers
+  href: API.Controllers.EskaeraDto.html
+  name: EskaeraDto
+  nameWithType: EskaeraDto
+  fullName: API.Controllers.EskaeraDto
+- uid: API.Controllers.EskaeraDetailDto
+  commentId: T:API.Controllers.EskaeraDetailDto
+  href: API.Controllers.EskaeraDetailDto.html
+  name: EskaeraDetailDto
+  nameWithType: EskaeraDetailDto
+  fullName: API.Controllers.EskaeraDetailDto
+- uid: API.Controllers.EskaeraCreateDto
+  commentId: T:API.Controllers.EskaeraCreateDto
+  parent: API.Controllers
+  href: API.Controllers.EskaeraCreateDto.html
+  name: EskaeraCreateDto
+  nameWithType: EskaeraCreateDto
+  fullName: API.Controllers.EskaeraCreateDto
+- uid: API.Controllers.EskaeraUpdateDto
+  commentId: T:API.Controllers.EskaeraUpdateDto
+  parent: API.Controllers
+  href: API.Controllers.EskaeraUpdateDto.html
+  name: EskaeraUpdateDto
+  nameWithType: EskaeraUpdateDto
+  fullName: API.Controllers.EskaeraUpdateDto
+- uid: API.Controllers.EskaeraOsagaiaDto
+  commentId: T:API.Controllers.EskaeraOsagaiaDto
+  href: API.Controllers.EskaeraOsagaiaDto.html
+  name: EskaeraOsagaiaDto
+  nameWithType: EskaeraOsagaiaDto
+  fullName: API.Controllers.EskaeraOsagaiaDto
+- uid: API.Controllers.EskaeraOsagaiaCreateDto
+  commentId: T:API.Controllers.EskaeraOsagaiaCreateDto
+  parent: API.Controllers
+  href: API.Controllers.EskaeraOsagaiaCreateDto.html
+  name: EskaeraOsagaiaCreateDto
+  nameWithType: EskaeraOsagaiaCreateDto
+  fullName: API.Controllers.EskaeraOsagaiaCreateDto
+- uid: API.Controllers.FakturakController
+  commentId: T:API.Controllers.FakturakController
+  href: API.Controllers.FakturakController.html
+  name: FakturakController
+  nameWithType: FakturakController
+  fullName: API.Controllers.FakturakController
+- uid: API.Controllers.HornitzaileakController
+  commentId: T:API.Controllers.HornitzaileakController
+  href: API.Controllers.HornitzaileakController.html
+  name: HornitzaileakController
+  nameWithType: HornitzaileakController
+  fullName: API.Controllers.HornitzaileakController
+- uid: API.Controllers.HornitzaileakController.HornitzaileDto
+  commentId: T:API.Controllers.HornitzaileakController.HornitzaileDto
+  href: API.Controllers.HornitzaileakController.html
+  name: HornitzaileakController.HornitzaileDto
+  nameWithType: HornitzaileakController.HornitzaileDto
+  fullName: API.Controllers.HornitzaileakController.HornitzaileDto
+  spec.csharp:
+  - uid: API.Controllers.HornitzaileakController
+    name: HornitzaileakController
+    href: API.Controllers.HornitzaileakController.html
+  - name: .
+  - uid: API.Controllers.HornitzaileakController.HornitzaileDto
+    name: HornitzaileDto
+    href: API.Controllers.HornitzaileakController.HornitzaileDto.html
+  spec.vb:
+  - uid: API.Controllers.HornitzaileakController
+    name: HornitzaileakController
+    href: API.Controllers.HornitzaileakController.html
+  - name: .
+  - uid: API.Controllers.HornitzaileakController.HornitzaileDto
+    name: HornitzaileDto
+    href: API.Controllers.HornitzaileakController.HornitzaileDto.html
+- uid: API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto
+  commentId: T:API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto
+  href: API.Controllers.HornitzaileakController.html
+  name: HornitzaileakController.OsagaiaHornitzaileDto
+  nameWithType: HornitzaileakController.OsagaiaHornitzaileDto
+  fullName: API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto
+  spec.csharp:
+  - uid: API.Controllers.HornitzaileakController
+    name: HornitzaileakController
+    href: API.Controllers.HornitzaileakController.html
+  - name: .
+  - uid: API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto
+    name: OsagaiaHornitzaileDto
+    href: API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto.html
+  spec.vb:
+  - uid: API.Controllers.HornitzaileakController
+    name: HornitzaileakController
+    href: API.Controllers.HornitzaileakController.html
+  - name: .
+  - uid: API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto
+    name: OsagaiaHornitzaileDto
+    href: API.Controllers.HornitzaileakController.OsagaiaHornitzaileDto.html
+- uid: API.Controllers.PlaterakController
+  commentId: T:API.Controllers.PlaterakController
+  href: API.Controllers.PlaterakController.html
+  name: PlaterakController
+  nameWithType: PlaterakController
+  fullName: API.Controllers.PlaterakController
+- uid: API.Controllers
+  commentId: N:API.Controllers
+  href: API.html
+  name: API.Controllers
+  nameWithType: API.Controllers
+  fullName: API.Controllers
+  spec.csharp:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.Controllers
+    name: Controllers
+    href: API.Controllers.html
+  spec.vb:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.Controllers
+    name: Controllers
+    href: API.Controllers.html

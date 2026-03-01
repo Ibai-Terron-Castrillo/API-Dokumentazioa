@@ -1,0 +1,249 @@
+### YamlMime:ManagedReference
+items:
+- uid: _2ErronkaAPI.Controllers
+  commentId: N:_2ErronkaAPI.Controllers
+  id: _2ErronkaAPI.Controllers
+  children:
+  - _2ErronkaAPI.Controllers.KajaController
+  - _2ErronkaAPI.Controllers.KategoriakController
+  - _2ErronkaAPI.Controllers.KomandaItemDto
+  - _2ErronkaAPI.Controllers.KomandaOharrakDto
+  - _2ErronkaAPI.Controllers.KomandaQuantityDto
+  - _2ErronkaAPI.Controllers.KomandakController
+  - _2ErronkaAPI.Controllers.LangileaController
+  - _2ErronkaAPI.Controllers.LanpostuaController
+  - _2ErronkaAPI.Controllers.LoginController
+  - _2ErronkaAPI.Controllers.LoginController.LoginRequest
+  - _2ErronkaAPI.Controllers.LoginController.LoginResponse
+  - _2ErronkaAPI.Controllers.LoginController.UserInfo
+  - _2ErronkaAPI.Controllers.MahaiakController
+  - _2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest
+  - _2ErronkaAPI.Controllers.OccupiedInfo
+  - _2ErronkaAPI.Controllers.OsagaiaDto
+  - _2ErronkaAPI.Controllers.OsagaiaHornitzaileaController
+  - _2ErronkaAPI.Controllers.OsagaiaHornitzaileaDto
+  - _2ErronkaAPI.Controllers.OsagaiakController
+  - _2ErronkaAPI.Controllers.StockUpdateDto
+  langs:
+  - csharp
+  - vb
+  name: _2ErronkaAPI.Controllers
+  nameWithType: _2ErronkaAPI.Controllers
+  fullName: _2ErronkaAPI.Controllers
+  type: Namespace
+  assemblies:
+  - API
+references:
+- uid: _2ErronkaAPI.Controllers.KajaController
+  commentId: T:_2ErronkaAPI.Controllers.KajaController
+  href: _2ErronkaAPI.Controllers.KajaController.html
+  name: KajaController
+  nameWithType: KajaController
+  fullName: _2ErronkaAPI.Controllers.KajaController
+- uid: _2ErronkaAPI.Controllers.KategoriakController
+  commentId: T:_2ErronkaAPI.Controllers.KategoriakController
+  href: _2ErronkaAPI.Controllers.KategoriakController.html
+  name: KategoriakController
+  nameWithType: KategoriakController
+  fullName: _2ErronkaAPI.Controllers.KategoriakController
+- uid: _2ErronkaAPI.Controllers.KomandakController
+  commentId: T:_2ErronkaAPI.Controllers.KomandakController
+  href: _2ErronkaAPI.Controllers.KomandakController.html
+  name: KomandakController
+  nameWithType: KomandakController
+  fullName: _2ErronkaAPI.Controllers.KomandakController
+- uid: _2ErronkaAPI.Controllers.KomandaItemDto
+  commentId: T:_2ErronkaAPI.Controllers.KomandaItemDto
+  href: _2ErronkaAPI.Controllers.KomandaItemDto.html
+  name: KomandaItemDto
+  nameWithType: KomandaItemDto
+  fullName: _2ErronkaAPI.Controllers.KomandaItemDto
+- uid: _2ErronkaAPI.Controllers.KomandaQuantityDto
+  commentId: T:_2ErronkaAPI.Controllers.KomandaQuantityDto
+  parent: _2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.Controllers.KomandaQuantityDto.html
+  name: KomandaQuantityDto
+  nameWithType: KomandaQuantityDto
+  fullName: _2ErronkaAPI.Controllers.KomandaQuantityDto
+- uid: _2ErronkaAPI.Controllers.KomandaOharrakDto
+  commentId: T:_2ErronkaAPI.Controllers.KomandaOharrakDto
+  parent: _2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.Controllers.KomandaOharrakDto.html
+  name: KomandaOharrakDto
+  nameWithType: KomandaOharrakDto
+  fullName: _2ErronkaAPI.Controllers.KomandaOharrakDto
+- uid: _2ErronkaAPI.Controllers.LangileaController
+  commentId: T:_2ErronkaAPI.Controllers.LangileaController
+  href: _2ErronkaAPI.Controllers.LangileaController.html
+  name: LangileaController
+  nameWithType: LangileaController
+  fullName: _2ErronkaAPI.Controllers.LangileaController
+- uid: _2ErronkaAPI.Controllers.LanpostuaController
+  commentId: T:_2ErronkaAPI.Controllers.LanpostuaController
+  href: _2ErronkaAPI.Controllers.LanpostuaController.html
+  name: LanpostuaController
+  nameWithType: LanpostuaController
+  fullName: _2ErronkaAPI.Controllers.LanpostuaController
+- uid: _2ErronkaAPI.Controllers.LoginController
+  commentId: T:_2ErronkaAPI.Controllers.LoginController
+  href: _2ErronkaAPI.Controllers.LoginController.html
+  name: LoginController
+  nameWithType: LoginController
+  fullName: _2ErronkaAPI.Controllers.LoginController
+- uid: _2ErronkaAPI.Controllers.LoginController.LoginRequest
+  commentId: T:_2ErronkaAPI.Controllers.LoginController.LoginRequest
+  parent: _2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.Controllers.LoginController.html
+  name: LoginController.LoginRequest
+  nameWithType: LoginController.LoginRequest
+  fullName: _2ErronkaAPI.Controllers.LoginController.LoginRequest
+  spec.csharp:
+  - uid: _2ErronkaAPI.Controllers.LoginController
+    name: LoginController
+    href: _2ErronkaAPI.Controllers.LoginController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.LoginController.LoginRequest
+    name: LoginRequest
+    href: _2ErronkaAPI.Controllers.LoginController.LoginRequest.html
+  spec.vb:
+  - uid: _2ErronkaAPI.Controllers.LoginController
+    name: LoginController
+    href: _2ErronkaAPI.Controllers.LoginController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.LoginController.LoginRequest
+    name: LoginRequest
+    href: _2ErronkaAPI.Controllers.LoginController.LoginRequest.html
+- uid: _2ErronkaAPI.Controllers.LoginController.LoginResponse
+  commentId: T:_2ErronkaAPI.Controllers.LoginController.LoginResponse
+  href: _2ErronkaAPI.Controllers.LoginController.html
+  name: LoginController.LoginResponse
+  nameWithType: LoginController.LoginResponse
+  fullName: _2ErronkaAPI.Controllers.LoginController.LoginResponse
+  spec.csharp:
+  - uid: _2ErronkaAPI.Controllers.LoginController
+    name: LoginController
+    href: _2ErronkaAPI.Controllers.LoginController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.LoginController.LoginResponse
+    name: LoginResponse
+    href: _2ErronkaAPI.Controllers.LoginController.LoginResponse.html
+  spec.vb:
+  - uid: _2ErronkaAPI.Controllers.LoginController
+    name: LoginController
+    href: _2ErronkaAPI.Controllers.LoginController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.LoginController.LoginResponse
+    name: LoginResponse
+    href: _2ErronkaAPI.Controllers.LoginController.LoginResponse.html
+- uid: _2ErronkaAPI.Controllers.LoginController.UserInfo
+  commentId: T:_2ErronkaAPI.Controllers.LoginController.UserInfo
+  parent: _2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.Controllers.LoginController.html
+  name: LoginController.UserInfo
+  nameWithType: LoginController.UserInfo
+  fullName: _2ErronkaAPI.Controllers.LoginController.UserInfo
+  spec.csharp:
+  - uid: _2ErronkaAPI.Controllers.LoginController
+    name: LoginController
+    href: _2ErronkaAPI.Controllers.LoginController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.LoginController.UserInfo
+    name: UserInfo
+    href: _2ErronkaAPI.Controllers.LoginController.UserInfo.html
+  spec.vb:
+  - uid: _2ErronkaAPI.Controllers.LoginController
+    name: LoginController
+    href: _2ErronkaAPI.Controllers.LoginController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.LoginController.UserInfo
+    name: UserInfo
+    href: _2ErronkaAPI.Controllers.LoginController.UserInfo.html
+- uid: _2ErronkaAPI.Controllers.MahaiakController
+  commentId: T:_2ErronkaAPI.Controllers.MahaiakController
+  href: _2ErronkaAPI.Controllers.MahaiakController.html
+  name: MahaiakController
+  nameWithType: MahaiakController
+  fullName: _2ErronkaAPI.Controllers.MahaiakController
+- uid: _2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest
+  commentId: T:_2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest
+  parent: _2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.Controllers.MahaiakController.html
+  name: MahaiakController.ComandaSessionRequest
+  nameWithType: MahaiakController.ComandaSessionRequest
+  fullName: _2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest
+  spec.csharp:
+  - uid: _2ErronkaAPI.Controllers.MahaiakController
+    name: MahaiakController
+    href: _2ErronkaAPI.Controllers.MahaiakController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest
+    name: ComandaSessionRequest
+    href: _2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest.html
+  spec.vb:
+  - uid: _2ErronkaAPI.Controllers.MahaiakController
+    name: MahaiakController
+    href: _2ErronkaAPI.Controllers.MahaiakController.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest
+    name: ComandaSessionRequest
+    href: _2ErronkaAPI.Controllers.MahaiakController.ComandaSessionRequest.html
+- uid: _2ErronkaAPI.Controllers.OccupiedInfo
+  commentId: T:_2ErronkaAPI.Controllers.OccupiedInfo
+  href: _2ErronkaAPI.Controllers.OccupiedInfo.html
+  name: OccupiedInfo
+  nameWithType: OccupiedInfo
+  fullName: _2ErronkaAPI.Controllers.OccupiedInfo
+- uid: _2ErronkaAPI.Controllers.OsagaiaHornitzaileaController
+  commentId: T:_2ErronkaAPI.Controllers.OsagaiaHornitzaileaController
+  href: _2ErronkaAPI.Controllers.OsagaiaHornitzaileaController.html
+  name: OsagaiaHornitzaileaController
+  nameWithType: OsagaiaHornitzaileaController
+  fullName: _2ErronkaAPI.Controllers.OsagaiaHornitzaileaController
+- uid: _2ErronkaAPI.Controllers.OsagaiaHornitzaileaDto
+  commentId: T:_2ErronkaAPI.Controllers.OsagaiaHornitzaileaDto
+  parent: _2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.Controllers.OsagaiaHornitzaileaDto.html
+  name: OsagaiaHornitzaileaDto
+  nameWithType: OsagaiaHornitzaileaDto
+  fullName: _2ErronkaAPI.Controllers.OsagaiaHornitzaileaDto
+- uid: _2ErronkaAPI.Controllers.OsagaiakController
+  commentId: T:_2ErronkaAPI.Controllers.OsagaiakController
+  href: _2ErronkaAPI.Controllers.OsagaiakController.html
+  name: OsagaiakController
+  nameWithType: OsagaiakController
+  fullName: _2ErronkaAPI.Controllers.OsagaiakController
+- uid: _2ErronkaAPI.Controllers.StockUpdateDto
+  commentId: T:_2ErronkaAPI.Controllers.StockUpdateDto
+  parent: _2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.Controllers.StockUpdateDto.html
+  name: StockUpdateDto
+  nameWithType: StockUpdateDto
+  fullName: _2ErronkaAPI.Controllers.StockUpdateDto
+- uid: _2ErronkaAPI.Controllers.OsagaiaDto
+  commentId: T:_2ErronkaAPI.Controllers.OsagaiaDto
+  href: _2ErronkaAPI.Controllers.OsagaiaDto.html
+  name: OsagaiaDto
+  nameWithType: OsagaiaDto
+  fullName: _2ErronkaAPI.Controllers.OsagaiaDto
+- uid: _2ErronkaAPI.Controllers
+  commentId: N:_2ErronkaAPI.Controllers
+  href: _2ErronkaAPI.html
+  name: _2ErronkaAPI.Controllers
+  nameWithType: _2ErronkaAPI.Controllers
+  fullName: _2ErronkaAPI.Controllers
+  spec.csharp:
+  - uid: _2ErronkaAPI
+    name: _2ErronkaAPI
+    href: _2ErronkaAPI.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers
+    name: Controllers
+    href: _2ErronkaAPI.Controllers.html
+  spec.vb:
+  - uid: _2ErronkaAPI
+    name: _2ErronkaAPI
+    href: _2ErronkaAPI.html
+  - name: .
+  - uid: _2ErronkaAPI.Controllers
+    name: Controllers
+    href: _2ErronkaAPI.Controllers.html
